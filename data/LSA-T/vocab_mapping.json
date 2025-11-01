@@ -1,0 +1,13 @@
+{
+  "source_vocab": "../../lsa_vocabulary.json",
+  "txt_vocab_size": 13664,
+  "gls_vocab_size": 4,
+  "dataset_type": "LSA-T (no glosses)",
+  "note": "LSA-T dataset does not use glosses, only keypoints and text transcriptions",
+  "special_tokens": {
+    "PAD": 0,
+    "SOS": 1,
+    "EOS": 2,
+    "UNK": 3
+  }
+}
