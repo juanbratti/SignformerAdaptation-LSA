@@ -2,6 +2,7 @@
 
 Adaptación del modelo Signformer para el dataset LSA-T (Lengua de Señas Argentina).
 
+Más detalle sobre esta adaptación en el siguiente link: https://drive.google.com/file/d/19bHvYNZaxtXRSftqhzxeh7DgqvL4ZGz3/view?usp=sharing
 ## Preparación
 
 ### 1. Descargar archivos del dataset LSA-T
